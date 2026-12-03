@@ -15,6 +15,7 @@
   "expectedCompletionDate": "Expected completion",
   "description": "Message to clients",
   "photos": "Site photos",
+  "photosAndVideos": "Site photos and videos",
   "clientNotifications": "Client notifications",
   "notifyClients": "Notify clients",
   "clientsNotifiedAt": "Clients notified on",

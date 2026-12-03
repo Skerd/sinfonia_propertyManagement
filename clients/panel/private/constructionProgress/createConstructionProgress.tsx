@@ -17,6 +17,7 @@ export default createGenericCreatePage<CreateConstructionProgressFormType>({
         progressPercent: 0,
         updateDate: companyToday(timeZone),
         photos: [],
+        videos: [],
         notifyClients: true,
     }),
     buildFormExtras: (params) => ({
@@ -31,10 +32,15 @@ export default createGenericCreatePage<CreateConstructionProgressFormType>({
         const formData = new FormData();
         const fields: Record<string, any> = {...data};
         const photos = fields.photos as File[] | undefined;
+        const videos = fields.videos as File[] | undefined;
         delete fields.photos;
+        delete fields.videos;
         formData.append("data", JSON.stringify(fields));
         if (Array.isArray(photos)) {
             photos.filter((f): f is File => f instanceof File).forEach((f) => formData.append("files", f));
+        }
+        if (Array.isArray(videos)) {
+            videos.filter((f): f is File => f instanceof File).forEach((f) => formData.append("videos", f));
         }
         return formData;
     },

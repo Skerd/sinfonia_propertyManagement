@@ -1864,6 +1864,7 @@
       "description": "Message to clients",
       "expectedCompletionDate": "Expected completion",
       "photos": "Site photos",
+      "videos": "Site videos",
       "notifyClients": "Notify clients",
       "clientsNotifiedAt": "Clients notified on",
       "clientsNotifiedCount": "Clients notified",

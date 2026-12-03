@@ -74,9 +74,10 @@ function ConstructionProgressCard({
                             <AccessGatedGalleryCarousel
                                 read={read}
                                 imageGallery={entity.photos || []}
+                                videoGallery={entity.videos || []}
                                 mainImagePath="photos"
                                 imageGalleryPath="photos"
-                                videoGalleryPath="photos"
+                                videoGalleryPath="videos"
                                 showThumbnails={false}
                                 allowFullScreen={false}
                                 coverAfterFirst

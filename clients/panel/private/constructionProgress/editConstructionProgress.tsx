@@ -17,11 +17,25 @@ export default createGenericEditPage<ConstructionProgress, EditConstructionProgr
         updateDate: calendarDay(data.updateDate),
         expectedCompletionDate: calendarDay(data.expectedCompletionDate),
         photos: refIds(data.photos),
+        videos: refIds(data.videos),
     }),
     buildFormExtras: (_entityId, _params, entity) => ({
         enableLocalFileMultipart: true,
         editMediaExistingList: entity?.photos ?? [],
+        editVideoExistingList: entity?.videos ?? [],
     }),
-    mapSubmitPayload: (data, {writeFields}) => mediaEditPayload(data, writeFields, "photos"),
+    // Photos travel as `files`; kept video ids go in the JSON and new videos as `videos`, merged by the server.
+    mapSubmitPayload: (data, {writeFields}) => {
+        const videos = data.videos ?? [];
+        const formData = mediaEditPayload(
+            {...data, videos: videos.filter((item): item is string => typeof item === "string" && item.trim() !== "")},
+            writeFields,
+            "photos",
+        );
+        if (writeFields.videos) {
+            videos.filter((item): item is File => item instanceof File).forEach((file) => formData.append("videos", file));
+        }
+        return formData;
+    },
     submitIcon: <IconDeviceFloppy />,
 });

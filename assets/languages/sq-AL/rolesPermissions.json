@@ -1864,6 +1864,7 @@
       "description": "Mesazh për klientët",
       "expectedCompletionDate": "Përfundimi i pritshëm",
       "photos": "Foto nga kantieri",
+      "videos": "Video nga kantieri",
       "notifyClients": "Njofto klientët",
       "clientsNotifiedAt": "Klientët u njoftuan më",
       "clientsNotifiedCount": "Klientë të njoftuar",

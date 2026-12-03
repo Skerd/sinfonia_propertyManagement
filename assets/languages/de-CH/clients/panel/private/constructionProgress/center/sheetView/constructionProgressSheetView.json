@@ -15,6 +15,7 @@
   "expectedCompletionDate": "Voraussichtliche Fertigstellung",
   "description": "Nachricht an die Kunden",
   "photos": "Baustellenfotos",
+  "photosAndVideos": "Baustellenfotos und -videos",
   "clientNotifications": "Kundenbenachrichtigungen",
   "notifyClients": "Kunden benachrichtigen",
   "clientsNotifiedAt": "Kunden benachrichtigt am",

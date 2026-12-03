@@ -66,6 +66,13 @@ function BlogArticlePageInner({
                 .filter((url): url is string => Boolean(url)),
         [post?.imageGallery],
     );
+    const videos = useMemo(
+        () =>
+            (post?.videoGallery ?? [])
+                .map((url) => resolveMarketingMediaUrl(url))
+                .filter((url): url is string => Boolean(url)),
+        [post?.videoGallery],
+    );
     const published = formatPublishedAt(post?.publishedAt, languageCode);
     const photos = useMemo(() => (cover ? [cover, ...gallery] : gallery), [cover, gallery]);
     const galleryStart = cover ? 1 : 0;
@@ -137,6 +144,13 @@ function BlogArticlePageInner({
                                     >
                                         <img src={url} alt="" className="block w-full object-cover" />
                                     </Button>
+                                ))}
+                            </div>
+                        ) : null}
+                        {videos.length > 0 ? (
+                            <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
+                                {videos.map((url) => (
+                                    <video key={url} src={url} controls playsInline preload="metadata" className="block aspect-video w-full rounded-[5px] bg-black object-contain" />
                                 ))}
                             </div>
                         ) : null}

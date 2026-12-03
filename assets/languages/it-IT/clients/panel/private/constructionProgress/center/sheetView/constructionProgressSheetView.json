@@ -15,6 +15,7 @@
   "expectedCompletionDate": "Completamento previsto",
   "description": "Messaggio ai clienti",
   "photos": "Foto del cantiere",
+  "photosAndVideos": "Foto e video del cantiere",
   "clientNotifications": "Notifiche ai clienti",
   "notifyClients": "Avvisa i clienti",
   "clientsNotifiedAt": "Clienti avvisati il",
