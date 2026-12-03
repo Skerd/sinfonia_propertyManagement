@@ -93,7 +93,7 @@
           "Immagine principale (obbligatoria) più gallerie, video, file extra e brochure marketing opzionali.",
           "Indirizzo: via, CAP, paese, città, stato/cantone opzionale, coordinate mappa (latitudine / longitudine). È la posizione usata dal sito pubblico e dalle e-mail.",
           "Valore e valuta dell'investimento — quanto è stato investito nell'edificio; Panoramica / Dashboard / ROI lo leggono, ma non ricalcolano da lì i prezzi delle unità.",
-          "Valuta di vendita, prezzo al m² e prezzo veranda al m² opzionali — indicazioni di prezzo, non un aggiornamento automatico di ogni prezzo unità.",
+          "Valuta di vendita, prezzo al m² e prezzo veranda al m² opzionali. Le unità il cui prezzo non è stato inserito a mano li seguono: (superficie netta + comune) × prezzo al m² + superficie veranda × prezzo veranda al m². Salvare una nuova tariffa ricalcola queste unità; un piano può avere tariffe proprie.",
           "Dati dell'edificio: superficie totale, area verde, piani fuori terra / interrati, parcheggi, garage, distanza dal centro.",
           "Classe energetica, numero permesso di costruire, date inizio lavori / completamento previsto / effettivo.",
           "Costruttori collegati, servizi commerciali, servizi di quartiere, tipi di immobile.",

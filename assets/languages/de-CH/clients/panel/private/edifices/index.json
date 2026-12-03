@@ -93,7 +93,7 @@
           "Hauptbild (Pflicht) plus optionale Galerien, Videos, Dateien, Broschüre.",
           "Adresse: Strasse, PLZ, Land, Stadt, optional Kanton/Staat, Koordinaten.",
           "Investitionswert und -währung — Überblick/Dashboard/ROI lesen das; Einheitspreise werden nicht automatisch umgeschrieben.",
-          "Optionale Verkaufswährung, Preis/m², Veranda-Preis/m² — Leitplanken, kein Massen-Update der Einheiten.",
+          "Optionale Verkaufswährung, Preis/m² und Veranda-Preis/m². Einheiten ohne von Hand gesetzten Preis folgen ihnen: (Netto- + Gemeinschaftsfläche) × Preis/m² + Verandafläche × Veranda-Preis/m². Wer einen neuen Satz speichert, berechnet diese Einheiten neu; ein Stockwerk kann eigene Sätze haben.",
           "Fakten: Fläche, Grünfläche, Geschosse über/unter Terrain, Parkplätze, Garagen, Distanz zum Zentrum.",
           "Energieklasse, Baubewilligungsnummer, Baustart / erwartete / tatsächliche Fertigstellung.",
           "Bauunternehmen, kommerzielle und Quartier-Einrichtungen, Immobilientypen.",

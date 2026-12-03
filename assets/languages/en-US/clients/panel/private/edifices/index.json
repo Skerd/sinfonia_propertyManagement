@@ -93,7 +93,7 @@
           "Main image (required) plus optional galleries, videos, extra files, and a marketing booklet.",
           "Address: street, postal code, country, city, optional state, and map coordinates (latitude / longitude). This is the location the public site and emails use.",
           "Investment value and investment currency — what was put into the building; Overview / Dashboard / ROI read this, they do not reprice units from it.",
-          "Optional sale currency, price per m², and veranda price per m² — guidance for pricing, not an automatic update of every unit price.",
+          "Optional sale currency, price per m², and veranda price per m². Units whose price was not set by hand follow them: (net + shared area) × price per m² + veranda area × veranda price per m². Saving a new rate reprices those units; a floor can set its own rates.",
           "Building facts: total area, green area, floors above/under ground, parking, garages, distance from city center.",
           "Energy class, building permit number, construction start / expected / actual completion dates.",
           "Contractors attached to the building, commercial facilities, neighborhood facilities, property types.",

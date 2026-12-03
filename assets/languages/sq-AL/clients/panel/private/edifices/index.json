@@ -93,7 +93,7 @@
           "Imazhi kryesor (i detyrueshëm) plus galeri, video, skedarë shtesë dhe broshurë marketingu opsionale.",
           "Adresa: rruga, kodi postar, shteti, qyteti, rajoni opsional, koordinatat e hartës (gjerësi / gjatësi). Kjo është vendndodhja që përdorin siti publik dhe emailet.",
           "Vlera e investimit dhe monedha e investimit — çfarë u vu në ndërtesë; vështrimi i përgjithshëm / paneli / ROI e lexojnë, nuk i riçmojnë njësitë prej saj.",
-          "Monedha e shitjes, çmimi për m² dhe çmimi i verandës për m² opsionale — udhëzime çmimi, jo përditësim automatik i çdo çmimi njësie.",
+          "Monedha e shitjes, çmimi për m² dhe çmimi i verandës për m² opsionale. Njësitë që nuk kanë çmim të vendosur me dorë i ndjekin: (sipërfaqja neto + e përbashkët) × çmimi për m² + sipërfaqja e verandës × çmimi i verandës për m². Ruajtja e një çmimi të ri i ricakton çmimin këtyre njësive; një kat mund të ketë çmimet e veta.",
           "Faktet e ndërtesës: sipërfaqja totale, sipërfaqja e gjelbër, kate mbi/nën tokë, vende parkimi, garazhe, distanca nga qendra.",
           "Klasa energjetike, numri i lejes së ndërtimit, datat e fillimit / përfundimit të pritur / përfundimit real.",
           "Konstruktorët e lidhur, objektet tregtare, objektet e lagjes, llojet e pronës.",
